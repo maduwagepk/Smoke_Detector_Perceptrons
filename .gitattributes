@@ -1,2 +1,17 @@
-# Auto detect text files and perform LF normalization
 * text=auto
+*.asc -text
+*.asy -text
+*.plt -text
+*.PcbDoc binary
+*.SchDoc binary
+*.PcbLib binary
+*.SchLib binary
+*.SLDASM binary
+*.SLDPRT binary
+*.STL binary
+*.STEP binary
+*.step binary
+*.pdf binary
+*.zip binary
+
+*.webp binary
