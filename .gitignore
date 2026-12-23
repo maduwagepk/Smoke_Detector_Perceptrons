@@ -1,0 +1,26 @@
+# LTspice generated artifacts
+*.[Rr][Aa][Ww]
+*.[Ll][Oo][Gg]
+*.net
+*.op.raw
+# Altium generated/recovery folders
+**/History/
+**/__Previews/
+**/Project Logs for*/
+**/Project Outputs for*/
+# SolidWorks temporary files
+~$*
+*.swj
+*.[Bb][Aa][Kk]
+**/$rpr_data/
+# Local private overlay and vendor model files
+docs/source-material/
+development/unclassified/
+development/simulations/ltspice/**/*.[Ll][Ii][Bb]
+development/simulations/ltspice/**/*.[Mm][Oo][Dd]
+development/simulations/ltspice/**/*.[Ss][Pp][Ii]
+development/simulations/ltspice/**/MCP6001.txt
+# Local OS/editor artifacts
+.DS_Store
+Thumbs.db
+*.tmp
